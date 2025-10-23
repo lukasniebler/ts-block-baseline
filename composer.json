@@ -1,0 +1,12 @@
+{
+  "name": "ln/baseline",
+  "description": "Baseline WordPress Plugin",
+  "type": "wordpress-plugin",
+  "license": "GPL",
+  "require": {},
+  "autoload": {
+    "psr-4": {
+      "LN\\Baseline\\": "includes/"
+    }
+  }
+}
